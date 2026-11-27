@@ -54,4 +54,4 @@ The converted amount will appear below the currency selectors.
 
 ## License
 
-See [LICENSE](LICENSE) for license information.
+This project is licensed under the [MIT License](LICENSE).
